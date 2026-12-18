@@ -1,0 +1,17 @@
+{
+  "name": "ctr-acceptance-liquidation-minutes",
+  "displayName": "Soạn Biên bản nghiệm thu và thanh lý khớp thời điểm xuất hóa đơn NĐ 70/2025",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ctr-acceptance-liquidation-minutes",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Soạn Biên bản nghiệm thu và thanh lý khớp thời điểm xuất hóa đơn NĐ 70/2025 - Biên bản nghiệm thu bàn giao (từng đợt hoặc hoàn thành) và Biên bản thanh lý | AI Skill Hợp đồng & NĐ 30",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ctr-acceptance-liquidation-minutes cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ctr-acceptance-liquidation-minutes"
+  ]
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mẫu Văn bản Hành chính & Hợp đồng Chuẩn A4 - Nghị định 30/2020/NĐ-CP</title>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 22mm 18mm 22mm 32mm;
+      @top-center {
+        content: counter(page);
+        font-family: "Times New Roman", Times, serif;
+        font-size: 13pt;
+        color: #000000;
+      }
+    }
+    @page :first {
+      @top-center { content: none; }
+    }
+    body {
+      font-family: "Times New Roman", Times, serif;
+      font-size: 13.5pt;
+      line-height: 1.35;
+      color: #000000;
+      margin: 0;
+    }
+    table.header-grid { width: 100%; border-collapse: collapse; margin-bottom: 12pt; }
+    table.header-grid td { vertical-align: top; text-align: center; }
+    .org-name { font-size: 12.5pt; font-weight: bold; text-transform: uppercase; }
+    .quoc-hieu { font-size: 12.5pt; font-weight: bold; text-transform: uppercase; }
+    .tieu-ngu { font-size: 13.5pt; font-weight: bold; border-bottom: 1pt solid #000; display: inline-block; padding-bottom: 2pt; }
+    .doc-num { font-size: 13pt; margin-top: 6pt; }
+    .date-line { font-size: 13.5pt; font-style: italic; margin-top: 6pt; }
+    .doc-title { text-align: center; font-size: 14pt; font-weight: bold; text-transform: uppercase; margin: 14pt 0 4pt 0; }
+    .doc-abstract { text-align: center; font-size: 13.5pt; font-weight: bold; margin: 0 0 14pt 0; }
+    p.body-para { text-indent: 1.27cm; text-align: justify; margin: 0 0 6pt 0; }
+    .sign-grid { width: 100%; border-collapse: collapse; margin-top: 18pt; page-break-inside: avoid; }
+    .sign-grid td { vertical-align: top; width: 50%; }
+    .noi-nhan { font-size: 11pt; line-height: 1.25; }
+    .sign-box { text-align: center; font-size: 13.5pt; }
+  </style>
+</head>
+<body>
+  <table class="header-grid">
+    <tr>
+      <td style="width: 42%;">
+        <div class="org-name">TÊN CƠ QUAN / DOANH NGHIỆP</div>
+        <div style="border-bottom: 1pt solid #000; width: 45%; margin: 3pt auto 0 auto;"></div>
+        <div class="doc-num">Số: .../CV-DN</div>
+      </td>
+      <td style="width: 58%;">
+        <div class="quoc-hieu">CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM</div>
+        <div class="tieu-ngu">Độc lập - Tự do - Hạnh phúc</div>
+        <div class="date-line">..., ngày 01 tháng 01 năm 2026</div>
+      </td>
+    </tr>
+  </table>
+  <div class="doc-title">TÊN LOẠI VĂN BẢN / HỢP ĐỒNG</div>
+  <div class="doc-abstract">Trích yếu nội dung văn bản</div>
+  <p class="body-para">Nội dung chính trình bày bằng phông Times New Roman, bảng mã Unicode (TCVN 6909:2001), chữ màu đen, cỡ chữ 13 hoặc 14, kiểu chữ đứng, khổ giấy A4 (210 mm x 297 mm), lề trên 20-25 mm, lề dưới 20-25 mm, lề trái 30-35 mm, lề phải 15-20 mm.</p>
+  <table class="sign-grid">
+    <tr>
+      <td class="noi-nhan">
+        <strong><em>Nơi nhận:</em></strong><br />
+        - Như trên;<br />
+        - Lưu: VT, HS./.
+      </td>
+      <td class="sign-box">
+        <strong>ĐẠI DIỆN THEO PHÁP LUẬT</strong><br />
+        <em>(Ký, ghi rõ họ tên và đóng dấu)</em>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
